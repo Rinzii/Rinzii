@@ -10,7 +10,6 @@ I take breaks from contributing from time to time to learn new topics on my own.
 - [CppToCsBridge](https://github.com/Rinzii/CppToCsBridge) <sub>2024+</sub><br /><sup>_A tool that generates the bindings needed to use C++ classes in C#._</sup>
 - [Mim](https://github.com/Rinzii/Mim) <sub>2023+</sub><br /><sup>_A linear algebra library for real-time graphics written in modern C++._</sup>
 - [Genesis Engine](https://github.com/Rinzii/Genesis) <sub>2023+</sub><br /><sup>_A small Vulkan game engine I worked on in my spare time using C++20._</sup>
-- [Dragon Archiver](https://github.com/WizWorksInc/DragonArchiver) <sub>2022+</sub><br /><sup>_A .NET tool for creating worlds and keeping track of notes for tabletop role-playing games._</sup>
 
 <sub>_You can also check out my gists [here](https://gist.github.com/Rinzii)._</sub>
 
